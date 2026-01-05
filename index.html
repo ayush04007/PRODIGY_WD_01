@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ayush Kumar | Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Poppins",sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    color:#ffffff;
+}
+
+/* NAVBAR */
+nav{
+    position:fixed;
+    top:0;
+    width:100%;
+    padding:14px 40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:transparent;
+    transition:0.3s ease;
+    z-index:1000;
+}
+
+nav.scrolled{
+    background:linear-gradient(135deg,#1e3c72,#2a5298);
+    box-shadow:0 10px 25px rgba(0,0,0,0.35);
+}
+
+.logo{
+    font-size:22px;
+    font-weight:600;
+}
+
+ul{
+    list-style:none;
+    display:flex;
+    gap:28px;
+}
+
+ul li a{
+    color:#fff;
+    text-decoration:none;
+    font-size:16px;
+    position:relative;
+}
+
+ul li a::after{
+    content:"";
+    position:absolute;
+    width:0;
+    height:2px;
+    background:#ffd166;
+    left:0;
+    bottom:-6px;
+    transition:0.3s;
+}
+
+ul li a:hover::after{
+    width:100%;
+}
+
+.menu-toggle{
+    display:none;
+    font-size:28px;
+    cursor:pointer;
+}
+
+/* SECTIONS */
+section{
+    min-height:85vh;
+    padding:100px 60px 70px;
+}
+
+/* TITLES */
+.section-title{
+    font-size:36px;
+    margin-bottom:20px;
+    color:#ffd166;
+}
+
+/* HOME */
+#home{
+    background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+}
+
+.home-container{
+    display:flex;
+    align-items:center;
+    gap:45px;
+    flex-wrap:wrap;
+}
+
+.home-text{
+    max-width:620px;
+    font-size:18px;
+    line-height:1.7;
+}
+
+.home-image img{
+    width:260px;
+    height:260px;
+    border-radius:50%;
+    object-fit:cover;
+    border:4px solid #ffd166;
+    box-shadow:0 0 30px rgba(0,0,0,0.4);
+}
+
+/* ABOUT */
+#about{
+    background:linear-gradient(135deg,#41295a,#2f0743);
+}
+
+.about-text{
+    max-width:950px;
+    font-size:18px;
+    line-height:1.8;
+}
+
+/* CONTACT */
+#contact{
+    background:linear-gradient(135deg,#134e5e,#71b280);
+}
+
+.contact-box{
+    font-size:18px;
+    line-height:2;
+}
+
+/* SOCIALS */
+#socials{
+    background:linear-gradient(135deg,#141e30,#243b55);
+}
+
+.socials{
+    display:flex;
+    gap:30px;
+    margin-top:30px;
+}
+
+.socials a img{
+    width:60px;
+    transition:0.3s;
+}
+
+.socials a img:hover{
+    transform:scale(1.15);
+}
+
+/* BOLD HIGHLIGHTS */
+strong{
+    color:#ffd166;
+}
+
+/* MOBILE */
+@media(max-width:768px){
+    ul{
+        position:absolute;
+        top:65px;
+        right:0;
+        width:100%;
+        background:linear-gradient(135deg,#1e3c72,#2a5298);
+        flex-direction:column;
+        display:none;
+    }
+
+    ul.active{
+        display:flex;
+    }
+
+    ul li{
+        padding:14px 0;
+        text-align:center;
+    }
+
+    .menu-toggle{
+        display:block;
+    }
+
+    .home-container{
+        flex-direction:column;
+        text-align:center;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav id="navbar">
+    <div class="logo">Ayush Kumar</div>
+    <div class="menu-toggle" id="menuToggle">☰</div>
+    <ul id="menu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#socials">Socials</a></li>
+    </ul>
+</nav>
+
+<!-- HOME -->
+<section id="home">
+    <h2 class="section-title">Hello 👋</h2>
+    <div class="home-container">
+        <div class="home-text">
+            My name is <strong>Ayush Kumar</strong>. I am <strong>20 years old</strong> and I am from
+            <strong>Lakhisarai, Bihar</strong>. I am a motivated individual with a growing interest
+            in learning new skills and building a strong foundation for my future.
+            I am focused on personal growth and continuously working toward achieving
+            my academic and professional goals.
+        </div>
+
+        <div class="home-image">
+            <img src="C:\Users\Ayush Kumar\Desktop\1st task\564332207_18081998657090297_3255227927376426105_n.jpg" alt="Ayush Kumar">
+        </div>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+    <h2 class="section-title">About Me</h2>
+    <div class="about-text">
+        My name is <strong>Ayush Kumar</strong>, a <strong>20-year-old Computer Science Engineering</strong>
+        graduate from <strong>Techno Bengal Institute of Technology</strong>, with a specialization
+        in <strong>Artificial Intelligence and Machine Learning</strong>. I am from
+        <strong>Lakhisarai, Bihar</strong> and have a strong interest in coding,
+        especially in <strong>web development</strong>.<br><br>
+
+        During my academic journey, I have worked on multiple practical projects,
+        including an <strong>online voting system using blockchain</strong> for secure
+        and transparent voting, and a <strong>face verification–based attendance system</strong>
+        to automate attendance management. I am passionate about learning new technologies
+        and building real-world applications, with the aim of continuously improving
+        my skills as a software developer.
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <h2 class="section-title">Contact</h2>
+    <div class="contact-box">
+        📞 Phone: <strong>+91 8271825707</strong><br>
+        📧 Email: <strong>ayushk15280@gmail.com</strong>
+    </div>
+</section>
+
+<!-- SOCIALS -->
+<section id="socials">
+    <h2 class="section-title">Social Media</h2>
+    <div class="socials">
+        <a href="https://www.instagram.com/ayush.04.07/" target="_blank">
+            <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png">
+        </a>
+        <a href="https://www.facebook.com/profile.php?id=61555380587774" target="_blank">
+            <img src="https://cdn-icons-png.flaticon.com/512/733/733547.png">
+        </a>
+        <a href="https://www.linkedin.com/in/ayush0407/" target="_blank">
+            <img src="https://cdn-icons-png.flaticon.com/512/3536/3536505.png">
+        </a>
+    </div>
+</section>
+
+<script>
+const navbar=document.getElementById("navbar");
+const menuToggle=document.getElementById("menuToggle");
+const menu=document.getElementById("menu");
+
+window.addEventListener("scroll",()=>{
+    navbar.classList.toggle("scrolled",window.scrollY>50);
+});
+
+menuToggle.addEventListener("click",()=>{
+    menu.classList.toggle("active");
+});
+
+document.querySelectorAll("a").forEach(link=>{
+    link.addEventListener("click",()=>{
+        menu.classList.remove("active");
+    });
+});
+</script>
+
+</body>
+</html>
